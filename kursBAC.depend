@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1796162298 source:c:\users\kya85\onedrive\Рабочий стол\kursbac\main.c
+	"game.h"
+
+1796162285 source:c:\users\kya85\onedrive\Рабочий стол\kursbac\game.c
+	"game.h"
+
+1796162274 c:\users\kya85\onedrive\Рабочий стол\kursbac\game.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<time.h>
+	<locale.h>
+	<windows.h>
+
